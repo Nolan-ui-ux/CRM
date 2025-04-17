@@ -1,0 +1,42 @@
+{
+  "name": "crm-mcp-app",
+  "description": "CRM avancé avec intégration Smartlead",
+  "repository": "https://github.com/nolannahmias/crm-mcp-app",
+  "keywords": ["node", "express", "react", "crm", "smartlead"],
+  "env": {
+    "JWT_SECRET": {
+      "description": "A secret key for verifying the integrity of signed cookies.",
+      "generator": "secret"
+    },
+    "JWT_EXPIRE": {
+      "description": "How long the JWT token is valid for",
+      "value": "30d"
+    },
+    "SMARTLEAD_API_KEY": {
+      "description": "Your Smartlead API key",
+      "value": "0de4b13b-15b8-40c1-ae75-2293dd13caf8_uowr5v4"
+    },
+    "SMARTLEAD_API_BASE_URL": {
+      "description": "Smartlead API base URL",
+      "value": "https://api.smartlead.ai/v1"
+    },
+    "APP_URL": {
+      "description": "The URL of your app",
+      "value": "https://crm-mcp-app.herokuapp.com"
+    },
+    "FRONTEND_URL": {
+      "description": "The URL of your frontend",
+      "value": "https://crm-mcp-app.herokuapp.com"
+    }
+  },
+  "addons": [
+    {
+      "plan": "mongolab:sandbox"
+    }
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+} 
